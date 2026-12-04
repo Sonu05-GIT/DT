@@ -106,7 +106,7 @@ fig = px.line(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -150,7 +150,7 @@ fault_fig = px.bar(
 
 st.plotly_chart(
     fault_fig,
-    use_container_width=True
+    width="stretch"
 )
 
 # Anomaly records
@@ -158,7 +158,7 @@ st.subheader("Anomaly Records")
 
 st.dataframe(
     abnormal,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -167,7 +167,7 @@ st.subheader("Complete Sensor Dataset")
 
 st.dataframe(
     data,
-    use_container_width=True
+    width="stretch"
 )
 
 

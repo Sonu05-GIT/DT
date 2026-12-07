@@ -1,0 +1,30 @@
+INDUSTRIAL PUMP DIGITAL TWIN
+EXPERIMENTAL RESULTS
+============================
+
+1. DATASET INFORMATION
+                     Metric  Value
+      Total Sensor Readings   1000
+Number of Sensor Parameters      6
+ Number of Fault Categories      6
+
+2. FAULT ANALYSIS
+    Fault_Type  Temperature  Vibration  Pressure     RPM  Flow_Rate  Motor_Current  Hydraulic_Power_W  Efficiency_Percent
+ Bearing Fault        64.21       4.69      5.53 1504.11     100.59           7.54            5481.90               54.82
+      Blockage        59.97       2.90      5.48 1503.21      79.05           7.50            4308.24               43.08
+       Leakage        60.35       1.96      4.46 1502.61      84.86           7.56            4625.06               46.25
+Motor Overload        68.12       1.99      5.51 1453.48      99.79           9.65            5438.82               54.39
+        Normal        59.88       1.98      5.50 1498.67      99.90           7.51            5444.32               54.44
+   Overheating        71.85       2.44      5.52 1503.64      99.85           7.96            5442.05               54.42
+
+3. MACHINE LEARNING RESULTS
+                   Metric  Value
+Total ML Test Predictions    200
+       Normal Predictions    136
+      Anomaly Predictions     64
+
+4. BUSINESS IMPACT
+             Business Metric  Before Digital Twin  After Digital Twin  Estimated Savings  Reduction Percentage
+Estimated Downtime (minutes)                  345               207.0              138.0                  40.0
+       Estimated Scrap Units                   46                32.2               13.8                  30.0
+
